@@ -1,0 +1,26 @@
+{
+  "attribution": {"aishub": "Open Waters AIS (https://openwaters.io/ais/). AISHub (https://www.aishub.net)"},
+  "type": "FeatureCollection",
+  "features": [
+    {"type": "Feature", "id": 366970120, "geometry": {"type": "Point", "coordinates": [-117.22958, 32.707121]},
+     "properties": {"beam": 12, "callsign": "WSQ7555", "cog": 224, "destination": "SAN DIEGO, CA", "draught": 2.3, "eta": "12-07 08:00", "flag": "US", "kind": "vessel", "length": 40, "mmsi": 366970120, "msg_type": "PositionReport", "name": "ADMIRAL HORNBLOBLOWE", "nav_status": 5, "seen": "2026-12-10T22:13:56Z", "sog": 12, "source": "aishub", "station": "aishub", "to_bow": 20, "to_port": 6, "to_starboard": 6, "to_stern": 20, "type": 60}},
+    {"type": "Feature", "id": 338558183, "geometry": {"type": "Point", "coordinates": [-117.218161, 32.764391]},
+     "properties": {"beam": 2, "flag": "US", "heading": 308, "kind": "vessel", "length": 4, "mmsi": 338558183, "msg_type": "StandardClassBPositionReport", "name": "SEASATS 101", "seen": "2026-12-10T21:59:10Z", "sog": 0, "source": "aisstream", "station": "aisstream", "type": 37}},
+    {"type": "Feature", "id": 367708610, "geometry": {"type": "Point", "coordinates": [-117.231878, 32.711321]},
+     "properties": {"cog": 283.3, "flag": "US", "kind": "vessel", "mmsi": 367708610, "msg_type": "PositionReport", "name": "EL PATRON", "seen": "2026-12-10T22:11:43Z", "sog": 0, "source": "aishub", "station": "aishub"}},
+    {"type": "Feature", "id": 636020001, "geometry": {"type": "Point", "coordinates": [-117.8878, 33.1462]},
+     "properties": {"cog": 141.2, "heading": 228, "flag": "LR", "kind": "vessel", "length": 186, "mmsi": 636020001, "msg_type": "ShipStaticData", "name": "ALIAGA EXPRESS", "nav_status": 0, "seen": "2026-12-10T22:14:58Z", "sog": 0.7, "source": "aisstream", "station": "aisstream", "type": 70}},
+    {"type": "Feature", "id": 369970001, "geometry": {"type": "Point", "coordinates": [-117.3921, 32.6889]},
+     "properties": {"cog": 54.8, "flag": "US", "kind": "vessel", "length": 155, "mmsi": 369970001, "msg_type": "PositionReport", "name": "WARSHIP", "nav_status": 0, "seen": "2026-12-10T22:14:34Z", "sog": 8.4, "source": "aisstream", "station": "aisstream", "type": 90}},
+    {"type": "Feature", "id": 367999001, "geometry": {"type": "Point", "coordinates": [-117.3731, 33.0548]},
+     "properties": {"cog": 322.0, "flag": "US", "kind": "vessel", "length": 13, "mmsi": 367999001, "msg_type": "StandardClassBPositionReport", "name": "S/V GCAPTAIN", "seen": "2026-12-10T22:13:35Z", "sog": 5.5, "source": "aishub", "station": "aishub", "type": 36}},
+    {"type": "Feature", "id": 367999002, "geometry": {"type": "Point", "coordinates": [-117.4402, 33.0301]},
+     "properties": {"cog": 346.2, "flag": "US", "kind": "vessel", "mmsi": 367999002, "msg_type": "PositionReport", "name": "US GOVT VESSEL------", "nav_status": 0, "seen": "2026-12-10T22:14:04Z", "sog": 12.8, "source": "aishub", "station": "aishub", "type": 35}},
+    {"type": "Feature", "id": 367999003, "geometry": {"type": "Point", "coordinates": [-117.3962, 33.2071]},
+     "properties": {"flag": "US", "kind": "vessel", "length": 14, "mmsi": 367999003, "msg_type": "StandardClassBPositionReport", "name": "TAILWIND", "seen": "2026-12-10T22:13:26Z", "sog": 0, "source": "aisstream", "station": "aisstream", "type": 36}},
+    {"type": "Feature", "id": 993692001, "geometry": {"type": "Point", "coordinates": [-117.31, 32.95]},
+     "properties": {"kind": "aton", "mmsi": 993692001, "msg_type": "AidsToNavigationReport", "name": "BUOY", "seen": "2026-12-10T22:13:26Z", "source": "aishub", "station": "aishub"}},
+    {"type": "Feature", "id": 367999004, "geometry": {"type": "Point", "coordinates": [-117.3519, 33.0621]},
+     "properties": {"cog": 360, "heading": 511, "flag": "US", "kind": "vessel", "length": 12, "mmsi": 367999004, "msg_type": "PositionReport", "name": "LEGACY        ?", "seen": "2026-12-10T22:14:58Z", "sog": 102.3, "source": "aisstream", "station": "aisstream", "type": 60}}
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "vesselwatch",
+  "version": "1.1.0",
+  "description": "An e-paper view of the ships passing your stretch of coast, drawn as they would look from where you stand.",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22.6" },
+  "scripts": {
+    "preview": "node --experimental-strip-types --no-warnings tools/preview-cli.ts",
+    "test": "node --experimental-strip-types --no-warnings --test test/*.test.ts",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "coast": "python3 tools/make-coast.py",
+    "fonts": "python3 tools/make-fonts.py"
+  },
+  "devDependencies": {
+    "wrangler": "^4"
+  }
+}

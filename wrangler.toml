@@ -1,0 +1,18 @@
+# Vesselwatch: a single Cloudflare Worker that draws the picture for the panel.
+# It stores nothing and needs no key.
+#
+#   npm run dev       try it on this computer at http://localhost:8787/screen-paper.png
+#   npm run deploy    put it live; the address it prints is what the panel points at
+#
+# All the settings for the view are in src/config.ts, not here.
+#
+# Two optional secrets, for a watcher who would rather not put an exact position
+# in a file (the position in src/config.ts is then only a stand-in):
+#   npx wrangler secret put HOME_LATITUDE
+#   npx wrangler secret put HOME_LONGITUDE
+# One more, only if the data service ever asks for a token:
+#   npx wrangler secret put OPENWATERS_TOKEN
+
+name = "vesselwatch"
+main = "src/index.ts"
+compatibility_date = "2026-08-26"
